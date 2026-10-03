@@ -62,6 +62,25 @@ arrow {
 %%
 
 https://github.com/liski29/uml/blob/main/test.puml
+```
+![Пример](https://github.com/liski29/uml/blob/main/test.puml)
+```
 
-[Пример](https://github.com/liski29/uml/blob/main/test.puml)
-[Ghbvth](https:////www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80)
+![Пример](https://github.com/liski29/uml/blob/main/test.puml)
+
+```
+![Ghbvth](https://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80)
+```
+
+![Ghbvth](https://www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80)
+
+Прокси-сервис PlantUML http://plantuml.com/server.html
+(см. https://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github?newreg=42616d98e99b4a6fbe1906c67a9cbd41)
+
+http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/liski29/uml/blob/main/test.puml
+
+http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt
+В формате Markdown на GitHub это будет выглядеть так:
+
+![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt)
+Недостатком этого метода является невозможность указать формат SVG (по умолчанию используется PNG)., иВозможно, обойти упомянутую в комментариях ошибку кэширования не получится..
