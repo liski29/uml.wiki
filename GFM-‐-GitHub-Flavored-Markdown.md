@@ -61,3 +61,7 @@ arrow {
 @enduml
 %%
 
+https://github.com/liski29/uml/blob/main/test.puml
+
+[Пример](https://github.com/liski29/uml/blob/main/test.puml)
+[Ghbvth](https:////www.plantuml.com/plantuml/png/SoWkIImgAStDuNBAJrBGjLDmpCbCJbMmKiX8pSd9vt98pKi1IW80)
